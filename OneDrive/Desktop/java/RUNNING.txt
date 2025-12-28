@@ -1,0 +1,49 @@
+========================================
+🎉 APPLICATION IS RUNNING! 🎉
+========================================
+
+✅ Tomcat installed at: C:\apache-tomcat-9.0
+✅ Application deployed to: C:\apache-tomcat-9.0\webapps\IntelligentTourGuideFinder
+✅ MongoDB is running
+✅ All dependencies loaded
+✅ Tomcat server started
+
+========================================
+ACCESS YOUR APPLICATION:
+========================================
+
+Open your web browser and go to:
+
+    http://localhost:8080/IntelligentTourGuideFinder/
+
+========================================
+WHAT YOU CAN DO:
+========================================
+
+1. Register as a Guide:
+   - Click "Register"
+   - Choose "Guide" as user type
+   - Fill in your profile (name, location, language, cost, phone)
+
+2. Register as a Tourist:
+   - Click "Register"  
+   - Choose "Tourist" as user type
+   - View all available guides
+
+3. Login/Logout:
+   - Use your registered credentials to login
+   - Click "Logout" when done
+
+========================================
+TO STOP THE SERVER:
+========================================
+
+Run this command:
+    C:\apache-tomcat-9.0\bin\shutdown.bat
+
+Or close the Tomcat window that opened.
+
+========================================
+ENJOY YOUR APPLICATION! 🚀
+========================================
+

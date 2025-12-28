@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Guides - Intelligent Tour Guide Finder</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/guides.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">🌟 Intelligent Tour Guide Finder</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="tourist-dashboard.html">Dashboard</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="#" class="logout-btn">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container guides-container">
+        <div class="search-section">
+            <h1>Find Your Perfect Tour Guide</h1>
+            <div class="form-group">
+                <input type="text" id="searchInput" placeholder="Search by name or location..." class="form-group input">
+            </div>
+            <div class="search-filters">
+                <div class="form-group">
+                    <label>Location</label>
+                    <select id="locationFilter" class="form-group select">
+                        <option value="">All Locations</option>
+                        <option value="New York">New York</option>
+                        <option value="Paris">Paris</option>
+                        <option value="Tokyo">Tokyo</option>
+                        <option value="London">London</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Language</label>
+                    <select id="languageFilter" class="form-group select">
+                        <option value="">All Languages</option>
+                        <option value="English">English</option>
+                        <option value="Spanish">Spanish</option>
+                        <option value="French">French</option>
+                        <option value="Japanese">Japanese</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Max Price (per day)</label>
+                    <select id="priceFilter" class="form-group select">
+                        <option value="">Any Price</option>
+                        <option value="50">Under $50</option>
+                        <option value="100">Under $100</option>
+                        <option value="200">Under $200</option>
+                        <option value="500">Under $500</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div id="guidesGrid" class="guides-grid">
+            <!-- Guides will be loaded here dynamically -->
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Intelligent Tour Guide Finder. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/search.js"></script>
+</body>
+</html>
+

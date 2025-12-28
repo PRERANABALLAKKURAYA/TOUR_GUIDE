@@ -1,0 +1,45 @@
+========================================
+✅ PORT CHANGED TO 8081
+========================================
+
+Tomcat port has been changed from 8080 to 8081
+to avoid conflict with Jenkins.
+
+Configuration updated in:
+C:\apache-tomcat-9.0\conf\server.xml
+
+========================================
+TO START TOMCAT MANUALLY:
+========================================
+
+1. Open a new Command Prompt or PowerShell window
+
+2. Navigate to Tomcat bin directory:
+   cd C:\apache-tomcat-9.0\bin
+
+3. Start Tomcat:
+   startup.bat
+
+4. Wait 15-20 seconds for Tomcat to start
+
+5. Open your browser and go to:
+   http://localhost:8081/IntelligentTourGuideFinder/
+
+========================================
+VERIFY PORT CHANGE:
+========================================
+
+The server.xml file shows:
+<Connector port="8081" protocol="HTTP/1.1"
+
+This confirms the port is now 8081.
+
+========================================
+TO STOP TOMCAT:
+========================================
+
+Run: C:\apache-tomcat-9.0\bin\shutdown.bat
+
+========================================
+
+
