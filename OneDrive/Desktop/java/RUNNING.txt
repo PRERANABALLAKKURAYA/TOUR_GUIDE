@@ -14,7 +14,7 @@ ACCESS YOUR APPLICATION:
 
 Open your web browser and go to:
 
-    http://localhost:8080/IntelligentTourGuideFinder/
+   http://localhost:8082/IntelligentTourGuideFinder/
 
 ========================================
 WHAT YOU CAN DO:

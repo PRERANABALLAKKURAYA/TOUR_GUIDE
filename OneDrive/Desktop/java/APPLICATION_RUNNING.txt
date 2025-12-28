@@ -2,7 +2,7 @@
 ✅ APPLICATION IS RUNNING ON LOCALHOST!
 ========================================
 
-Tomcat Status: ✅ RUNNING on Port 8081
+Tomcat Status: ✅ RUNNING on Port 8082
 MongoDB Status: ✅ RUNNING
 Application: ✅ DEPLOYED and ACCESSIBLE
 
@@ -11,35 +11,35 @@ ACCESS YOUR APPLICATION:
 ========================================
 
 🌐 Main Landing Page:
-   http://localhost:8081/IntelligentTourGuideFinder/index.html
+   http://localhost:8082/IntelligentTourGuideFinder/index.html
 
 🔐 Login Page:
-   http://localhost:8081/IntelligentTourGuideFinder/login.html
+   http://localhost:8082/IntelligentTourGuideFinder/login.html
 
 📝 Register Page:
-   http://localhost:8081/IntelligentTourGuideFinder/register.html
+   http://localhost:8082/IntelligentTourGuideFinder/register.html
 
 📊 Tourist Dashboard:
-   http://localhost:8081/IntelligentTourGuideFinder/pages/tourist-dashboard.html
+   http://localhost:8082/IntelligentTourGuideFinder/pages/tourist-dashboard.html
 
 👤 Guide Dashboard:
-   http://localhost:8081/IntelligentTourGuideFinder/pages/guide-dashboard.html
+   http://localhost:8082/IntelligentTourGuideFinder/pages/guide-dashboard.html
 
 🔍 Find Guides:
-   http://localhost:8081/IntelligentTourGuideFinder/pages/guide-listing.html
+   http://localhost:8082/IntelligentTourGuideFinder/pages/guide-listing.html
 
 ========================================
 ORIGINAL JSP PAGES (Still Available):
 ========================================
 
 📄 JSP Landing:
-   http://localhost:8081/IntelligentTourGuideFinder/index.jsp
+   http://localhost:8082/IntelligentTourGuideFinder/index.jsp
 
 🔐 JSP Login:
-   http://localhost:8081/IntelligentTourGuideFinder/login.jsp
+   http://localhost:8082/IntelligentTourGuideFinder/login.jsp
 
 📝 JSP Register:
-   http://localhost:8081/IntelligentTourGuideFinder/register.jsp
+   http://localhost:8082/IntelligentTourGuideFinder/register.jsp
 
 ========================================
 WHAT TO TEST:
